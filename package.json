@@ -1,0 +1,7 @@
+{
+  "name": "agy-voice",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "description": "Zero-dependency local TTS plugin for Antigravity reusing GPT-SoVITS singleton and voice packs."
+}

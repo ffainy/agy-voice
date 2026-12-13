@@ -1,0 +1,24 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "agy-voice",
+  "displayName": "AGY Voice",
+  "version": "0.1.0",
+  "description": "本地零依赖 Antigravity 桌面端语音播报插件：复用本机 GPT-SoVITS 单例与声线包，支持语音总结播报、声线切换与一键/空闲内存释放。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "用语音帮我总结一下刚才的结果",
+    "列出当前可用的语音声线包和内存状态",
+    "我要打游戏了，释放本地语音引擎占用的内存"
+  ],
+  "author": {
+    "name": "farfaraway"
+  },
+  "license": "MIT",
+  "keywords": [
+    "voice",
+    "tts",
+    "gpt-sovits",
+    "audio",
+    "speech"
+  ]
+}
